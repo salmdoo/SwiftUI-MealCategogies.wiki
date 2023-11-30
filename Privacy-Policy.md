@@ -1,13 +1,13 @@
 
-**Privacy Policy for MealMingle**
+**Privacy Policy for YumYard**
 
 *Effective Date: Nov 24, 2023*
 
-Thank you for using MealMingle! This Privacy Policy outlines how we collect, use, and protect information when you use our application.
+Thank you for using YumYard! This Privacy Policy outlines how we collect, use, and protect information when you use our application.
 
 ### No Login Required
 
-MealMingle allows users to review meal lists and recipe details without requiring user accounts or logins. While this enhances user convenience, please be aware that reviews are publicly visible within the application.
+YumYard allows users to review meal lists and recipe details without requiring user accounts or logins. While this enhances user convenience, please be aware that reviews are publicly visible within the application.
 
 ### Changes to This Privacy Policy
 
@@ -17,4 +17,4 @@ We may update this Privacy Policy to reflect changes to our information practice
 
 If you have any questions or concerns about our Privacy Policy, please contact us at salmdoo.cs@gmail.com
 
-By using MealMingle, you agree to the terms outlined in this Privacy Policy.
+By using YumYard, you agree to the terms outlined in this Privacy Policy.
